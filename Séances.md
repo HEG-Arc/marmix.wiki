@@ -2,20 +2,6 @@
 
 # Note de la séance
 
-Le journal de travail sera un wiki :
-* Il n’y a pas besoin de noter les horaires
-* Le wiki nous permet d’y retrouver des informations
-
-On y écrit :
-* ce qu’on y a lu
-* l’intérêt de ce qu'on a lu
-* les questions
-* nos idées
-* les concepts en anglais
-* Les articles pas intéressants
-* nos discussion
-* nos recherches
-
 Les marchés de prédiction sont beaucoup utilisés dans la finance mais très peu dans le domaine des système d'information.
 
 Ils ne fonctionnent pas dans tous les cas, cela dépend de leur design.
@@ -33,12 +19,45 @@ Avoir un prototype à la fin du projet c'est bien mais c'est pas le plus importa
 
 Bonne idée : Plateforme qui permet de choisir l'algorithme, choisir le market maker.
 
+Le projet sera plutôt axé pour les entreprises que pour le public, d'avoir une plateforme dans les entreprises. Il faut trouver ce qu'il fonctionne.
+
+La qualité de la conception et de l'architecture est plus importante que la qualité du code et du visuel.
+
+L'architecture doit être bien réfléchit(best case architecture).
+
+Exemple : (IdeaSphere)
 
 
+
+**Concernant l'organisation :**
+
+Le journal de travail sera un wiki :
+* Il n’y a pas besoin de noter les horaires
+* Le wiki nous permet d’y retrouver des informations
+
+On y écrit :
+* ce qu’on y a lu
+* l’intérêt de ce qu'on a lu
+* les questions
+* nos idées
+* les concepts en anglais
+* Les articles pas intéressants
+* nos discussion
+* nos recherches
 
 L'évaluation est basé sur comment j'ai fais pour préparer mon modèle de recherche, l'architecture est-elle justifiable ?
 
 2 prochains jours (14.03/15.03) : Clarifier le sujet, dégrossir. Rendez-vous en début de semaine prochaine (18.03-19.03)
+
+Objectifs :
+* Différence avec la bourse
+* Que ce que le design de fabrication de market
+* Le processus
+* Comment créer la plateforme
+Modèle de recherche
+* Avec/sans marketmaker
+* Architecture plugable
+* Où j'ai trouvé les choses et comment je me suis organisé avec
 
 
 ***
