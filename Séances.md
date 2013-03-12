@@ -5,12 +5,12 @@
 Le journal de travail sera un wiki :
 * Il n’y a pas besoin de noter les horaires
 * On y écrit
-* * ce qu’on y a lu
-* * l’intérêt et le désintérêt de ce qu’on y a lu
-* * les questions
-* * nos idées
-* * les concepts en anglais
-* * Les articles pas intéressants
+** ce qu’on y a lu
+** l’intérêt et le désintérêt de ce qu’on y a lu
+** les questions
+** nos idées
+** les concepts en anglais
+** Les articles pas intéressants
 * Le wiki nous permet d’y retrouver des informations
 
 
