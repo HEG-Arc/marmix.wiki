@@ -1,6 +1,6 @@
 ### Séance 1 - 12-03-2013
 
-Résumé## 
+## Résumé
 
 Le journal de travail sera un wiki :
 * Il n’y a pas besoin de noter les horaires
