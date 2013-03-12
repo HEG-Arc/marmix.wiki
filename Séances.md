@@ -21,13 +21,15 @@ Bonne idée : Plateforme qui permet de choisir l'algorithme, choisir le market m
 
 Le projet sera plutôt axé pour les entreprises que pour le public, d'avoir une plateforme dans les entreprises. Il faut trouver ce qu'il fonctionne.
 
+Le but principal c'est pas d'avoir quelque chose de vendable, le but c'est que si on dit que notre projet est mieux qu'un autre, il faut expliquer pourquoi il est mieux.
+
 La qualité de la conception et de l'architecture est plus importante que la qualité du code et du visuel.
 
 L'architecture doit être bien réfléchit(best case architecture).
 
 Exemple : (IdeaSphere)
 
-
+Montreal utilise actuellement une simulation sur SAP, le but ce serait d'arriver avec un marché qu'on peut plugger simplement à leur (à un) système et de pouvoir ensuite le déployer dans les universités.
 
 **Concernant l'organisation :**
 
@@ -55,12 +57,11 @@ Objectifs :
 * Le processus
 * Comment créer la plateforme
 Modèle de recherche
-* Avec/sans marketmaker
-* Architecture plugable
-* Où j'ai trouvé les choses et comment je me suis organisé avec
+* - Avec/sans marketmaker
+* - Architecture plugable
+* - Où j'ai trouvé les choses et comment je me suis organisé avec
 
 
 ***
-
 
 
