@@ -6,7 +6,7 @@ Les marchés de prédiction sont beaucoup utilisés dans la finance mais très p
 
 Ils ne fonctionnent pas dans tous les cas, cela dépend de leur design.
 
-InkLane est trop simple. MarMix est trop complexe, il fonctionne bien avec des étudiants mais très peu avec des chercheurs.
+Inkling est trop simple. MarMix est trop complexe, il fonctionne bien avec des étudiants mais très peu avec des chercheurs.
 
 Le but serait d'avoir une plateforme plus modulable.
 
@@ -63,5 +63,4 @@ Modèle de recherche
 
 
 ***
-
 
