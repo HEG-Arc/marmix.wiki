@@ -22,3 +22,4 @@ Que ce qu'un market-maker dans un marché de prédiction ?
 * Demander l'article "Prediction Markets: Fundamentals, Designs, and Applications" : http://gw2jh3xr2c.search.serialssolutions.com/?sid=sersol&SS_jc=TC0000601001&title=Prediction%20Markets%3A%20Fundamentals%2C%20Designs%2C%20and%20Applications
 * Essayer Zocalo.
 * Lire Zocalo: An Open Source Platform for Deploying Prediction Markets
+* Jeter un oeil à "Combinatorial Information Market Design" de Robin Hanson http://hanson.gmu.edu/combobet.pdf
