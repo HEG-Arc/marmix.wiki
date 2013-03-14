@@ -21,19 +21,19 @@ Behavorial science : Explications de phénomène.
 
 ### Lignes de conduite pour la "Design Science" dans la cadre de recherche dans le domaine des système d'informations (Design Science Research Guidelines)
 
-1. Concevoir un artéfact
+1. _La conception en tant qu'artéfact (Design as an Artifact)_
 La recherche doit produire un artéfact viable.
-1. Relever les problèmes
+1. _Relever les problèmes (Problem Relevance)_
 L'objectif est de développer des solution technologique à des problèmes métiers.
-1. Évaluer la conception
+1. _Évaluer la conception (Design Evaluation)_
 La valeur, la qualité et l'efficacité d'un artéfact doit être démontré avec des méthodes d'évaluations bien exécutées
-1. Contributions à la recherche
+1. _Contributions à la recherche (Research Contributions)_
 La recherche doit fournir une contribution dans le domaine de la conception de l'artéfact, dans les méthodologies de conception.
-1. Rigueur de la recherche
+1. _Rigueur de la recherche (Research Rigor)_
 La recherche doit être effectué en appliquant des méthodes rigoureuse
-1. La conception comme processus de recherche
+1. _La conception comme processus de recherche (Design as a Search Process)_
 La recherche pour la production d'un artéfact doit être fait sur d
-1. Communication sur la recherche
+1. _Communication sur la recherche (Communication of Research)_
 La recherche doit être présenté du côté technologique mais aussi managérial.
 
 
