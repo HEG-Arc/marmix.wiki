@@ -4,40 +4,9 @@ Séance avec Dr.Cédric Gaspoz et Mr.Alessio De Santo, les notes sont disponible
 ## Jeudi 14.03.2013
 **Lecture de Design Science in Information System Research, MIS Quarterly :**
 
-Design Science est un processus de résolution de problème. Le principe est de concevoir des artéfacts, en évaluant ces artéfacts nous allons résoudre d'autres problèmes ce qui va nous permettre de réaliser de nouveaux artéfacts. C'est donc une méthode itérative.
-
-Le processus de conception est une séquence d'activités d'expertise produisant un produit innovant (design artifact/l’artéfact de conception). L'évaluation de l'artéfact fournit ensuite un feedback et une meilleur compréhension du problème afin d'améliorer la qualité du produit et du processus de conception.
-
-Un artéfact peut être de 4 types, constructions (constructs),modèles (models),méthodes (methods) et instanciations (instantiations):
-* Les constructions (constructs) fournissent le vocabulaire et la symbolique utilisée pour définir les problèmes et les solutions.
-* Les modèles (models) utilisent les constructions pour représenter une situation réelle,  ils nous aident à comprendre les problèmes et les solutions.
-* Les méthodes (methods) définissent les processus.
-* Les instanciations (instantiations) montrent que les constructions,modèles,méthodes peuvent être implémentés dans un système fonctionnel.
 
 
-
-
-Behavorial science : Explications de phénomène.
-
-### Lignes de conduite pour la "Design Science" dans la cadre de recherche dans le domaine des système d'informations (Design Science Research Guidelines)
-
-1. _La conception en tant qu'artéfact (Design as an Artifact)_
-La recherche doit produire un artéfact viable.
-1. _Relever les problèmes (Problem Relevance)_
-L'objectif est de développer des solution technologique à des problèmes métiers.
-1. _Évaluer la conception (Design Evaluation)_
-La valeur, la qualité et l'efficacité d'un artéfact doit être démontré avec des méthodes d'évaluations bien exécutées
-1. _Contributions à la recherche (Research Contributions)_
-La recherche doit fournir une contribution dans le domaine de la conception de l'artéfact, dans les méthodologies de conception.
-1. _Rigueur de la recherche (Research Rigor)_
-La recherche doit être effectué en appliquant des méthodes rigoureuse
-1. _La conception comme processus de recherche (Design as a Search Process)_
-La recherche pour la production d'un artéfact doit être fait sur d
-1. _Communication sur la recherche (Communication of Research)_
-La recherche doit être présenté du côté technologique mais aussi managérial.
-
-
-
+Essai de la plateforme publique Inkling : http://home.inklingmarkets.com/
 
 
 ### ISSUES
