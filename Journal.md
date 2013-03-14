@@ -10,4 +10,4 @@ Essai de la plateforme publique Inkling : http://home.inklingmarkets.com/
 ### ISSUES
 Aucun problème
 ## TODO
-...
+Se renseigner sur The Wisdom of Crowds de James Surowiecki qui semble être célèbre.
