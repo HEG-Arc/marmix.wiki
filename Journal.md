@@ -14,7 +14,9 @@ Essai de la plateforme de marché de prédiction publique Inkling : http://home.
 
 
 ### ISSUES
-Aucun problème
+
+Que ce qu'un market-maker dans un marché de prédiction ?
+
 ## TODO
 * Se renseigner sur The Wisdom of Crowds de James Surowiecki qui semble être célèbre.
 * Demander l'article "Prediction Markets: Fundamentals, Designs, and Applications" : http://gw2jh3xr2c.search.serialssolutions.com/?sid=sersol&SS_jc=TC0000601001&title=Prediction%20Markets%3A%20Fundamentals%2C%20Designs%2C%20and%20Applications
