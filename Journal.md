@@ -2,7 +2,25 @@
 Séance avec Dr.Cédric Gaspoz et Mr.Alessio De Santo, les notes sont disponibles dans la page Séances du wiki.
 
 ## Jeudi 14.03.2013
-### Lecture de Design Science in Information System Research, MIS Quarterly :
+**Lecture de Design Science in Information System Research, MIS Quarterly :**
+
+Design Science est un processus de résolution de problème. Le principe est de concevoir des artéfacts, en évaluant ces artéfacts nous allons résoudre d'autres problèmes ce qui va nous permettre de réaliser de nouveaux artéfacts. C'est donc une méthode itérative.
+
+Le processus de conception est une séquence d'activités d'expertise produisant un produit innovant (design artifact/l’artéfact de conception). L'évaluation de l'artéfact fournit ensuite un feedback et une meilleur compréhension du problème afin d'améliorer la qualité du produit et du processus de conception.
+
+Un artéfact peut être de 4 types, constructions (constructs),modèles (models),méthodes (methods) et instanciations (instantiations):
+* Les constructions (constructs) fournissent le vocabulaire et la symbolique utilisée pour définir les problèmes et les solutions.
+* Les modèles (models) utilisent les constructions pour représenter une situation réelle,  ils nous aident à comprendre les problèmes et les solutions.
+* Les méthodes (methods) définissent les processus.
+* Les instanciations (instantiations) montrent que les constructions,modèles,méthodes peuvent être implémentés dans un système fonctionnel.
+
+
+Behavorial science : Explications de phénomène.
+
+### Lignes de conduite pour la "Design Science" dans la cadre de recherche dans le domaine des système d'informations
+
+
+
 
 ### ISSUES
 Aucun problème
