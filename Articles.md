@@ -31,3 +31,5 @@ La recherche doit être effectué en appliquant des méthodes rigoureuse
 La recherche pour la production d'un artéfact doit être fait sur d
 1. _Communication sur la recherche (Communication of Research)_
 La recherche doit être présenté du côté technologique mais aussi managérial.
+
+## Preparing a Negotiated R&D Portfolio with a Prediction Market
