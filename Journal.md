@@ -19,7 +19,7 @@ Un artéfact peut être de 4 types, constructions (constructs),modèles (models)
 
 Behavorial science : Explications de phénomène.
 
-### Lignes de conduite pour la "Design Science" dans la cadre de recherche dans le domaine des système d'informations (Design Science Research Guidelines)
+# Lignes de conduite pour la "Design Science" dans la cadre de recherche dans le domaine des système d'informations (Design Science Research Guidelines)
 
 1. _La conception en tant qu'artéfact (Design as an Artifact)_
 La recherche doit produire un artéfact viable.
