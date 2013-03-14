@@ -15,9 +15,27 @@ Un artéfact peut être de 4 types, constructions (constructs),modèles (models)
 * Les instanciations (instantiations) montrent que les constructions,modèles,méthodes peuvent être implémentés dans un système fonctionnel.
 
 
+
+
 Behavorial science : Explications de phénomène.
 
-### Lignes de conduite pour la "Design Science" dans la cadre de recherche dans le domaine des système d'informations
+### Lignes de conduite pour la "Design Science" dans la cadre de recherche dans le domaine des système d'informations (Design Science Research Guidelines)
+
+1. Concevoir un artéfact
+La recherche doit produire un artéfact viable.
+1. Relever les problèmes
+L'objectif est de développer des solution technologique à des problèmes métiers.
+1. Évaluer la conception
+La valeur, la qualité et l'efficacité d'un artéfact doit être démontré avec des méthodes d'évaluations bien exécutées
+1. Contributions à la recherche
+La recherche doit fournir une contribution dans le domaine de la conception de l'artéfact, dans les méthodologies de conception.
+1. Rigueur de la recherche
+La recherche doit être effectué en appliquant des méthodes rigoureuse
+1. La conception comme processus de recherche
+La recherche pour la production d'un artéfact doit être fait sur d
+1. Communication sur la recherche
+La recherche doit être présenté du côté technologique mais aussi managérial.
+
 
 
 
