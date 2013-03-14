@@ -1,3 +1,5 @@
+## Design Science in Information System Research, MIS Quarterly
+
 Design Science est un processus de résolution de problème. Le principe est de concevoir des artéfacts, en évaluant ces artéfacts nous allons résoudre d'autres problèmes ce qui va nous permettre de réaliser de nouveaux artéfacts. C'est donc une méthode itérative.
 
 Le processus de conception est une séquence d'activités d'expertise produisant un produit innovant (design artifact/l’artéfact de conception). L'évaluation de l'artéfact fournit ensuite un feedback et une meilleur compréhension du problème afin d'améliorer la qualité du produit et du processus de conception.
