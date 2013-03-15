@@ -20,6 +20,13 @@ Essai de la plateforme de marché de prédiction publique Inkling : http://home.
 
 --
 
+## Vendredi 15.03.2013
+
+Essai de Zocalo.
+
+### ISSUES
+
+
 ## TODO
 * Se renseigner sur The Wisdom of Crowds de James Surowiecki qui semble être célèbre.
 * Demander l'article "Prediction Markets: Fundamentals, Designs, and Applications" : http://gw2jh3xr2c.search.serialssolutions.com/?sid=sersol&SS_jc=TC0000601001&title=Prediction%20Markets%3A%20Fundamentals%2C%20Designs%2C%20and%20Applications
@@ -28,6 +35,3 @@ Essai de la plateforme de marché de prédiction publique Inkling : http://home.
 * Lire Zocalo: An Open Source Platform for Deploying Prediction Markets
 * Jeter un oeil à "Combinatorial Information Market Design" et "Logarithmic Market Scoring Rules for
 Modular Combinatorial Information Aggregation" de Robin Hanson
-
-## Vendredi 15.03.2013
-
