@@ -25,7 +25,8 @@ Essai de la plateforme de marché de prédiction publique Inkling : http://home.
 * Essai de Zocalo.
 * Résumé de "Preparing a Negotiated R&D Portfolio with a Prediction Market". (Disponible dans Articles).
 * Lecture de "Prediction Markets as Web 2.0 Tools for Enterprise 2.0"
-
+* Lecture de "The MarMix Project"
+* Lecture de "Info-day, S. (2006). Application of SWITCHaai in a prediction market."
 
 ### ISSUES
 
@@ -38,3 +39,6 @@ Impossible de faire tourner Zocalo.
 * Lire Zocalo: An Open Source Platform for Deploying Prediction Markets
 * Jeter un oeil à "Combinatorial Information Market Design" et "Logarithmic Market Scoring Rules for
 Modular Combinatorial Information Aggregation" de Robin Hanson
+* Lire "Berg, J. E., & Rietz, T. A. (2003). Prediction Markets as Decision Support Systems"
+* Lire "Pennock, D. M. (2004). A dynamic pari-mutuel market for hedging, wagering, and information aggregation."
+* Lire "Gaspoz, C. (2005). Utilisation d  ’ un marché prédictif dans le cadre du projet MICS"
