@@ -26,11 +26,11 @@ Essai de Zocalo.
 
 ### ISSUES
 
+Impossible de faire tourner Zocalo.
 
 ## TODO
 * Se renseigner sur The Wisdom of Crowds de James Surowiecki qui semble être célèbre.
 * Demander l'article "Prediction Markets: Fundamentals, Designs, and Applications" : http://gw2jh3xr2c.search.serialssolutions.com/?sid=sersol&SS_jc=TC0000601001&title=Prediction%20Markets%3A%20Fundamentals%2C%20Designs%2C%20and%20Applications
-* Essayer Zocalo.
 * Regarder le code source de USIFEX
 * Lire Zocalo: An Open Source Platform for Deploying Prediction Markets
 * Jeter un oeil à "Combinatorial Information Market Design" et "Logarithmic Market Scoring Rules for
