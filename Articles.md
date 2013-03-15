@@ -33,3 +33,11 @@ La recherche pour la production d'un artéfact doit être fait sur d
 La recherche doit être présenté du côté technologique mais aussi managérial.
 
 ## Preparing a Negotiated R&D Portfolio with a Prediction Market
+
+Les marchés de prédiction sont des marchés de contrat à terme (future) dont les actifs sont liés à un projet particulier. Ces marchés incorporent une grandes quantités d'information éparpillées sur plusieurs acteurs ayant des intérêts différents. L'information est automatiquement agrégée en un prix d'équilibre, ce prix représentant la valeur du projet.
+
+Différents nom pour "Prediction markets" : "idea futures markets","information markets","virtual stock markets","securities trading of concepts markets".
+
+
+
+
