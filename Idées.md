@@ -1,2 +1,2 @@
 * Utiliser des technologies plus moderne : app mobile, social trading?(Envoie de SMS en 2006 fut has-been après à peine 2 ans)
-* Utiliser des éléments de Game Design pour inciter les personnes à "trader".
+* Utiliser des éléments de Game Design pour motiver les personnes à "trader".
