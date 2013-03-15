@@ -28,3 +28,6 @@ Essai de la plateforme de marché de prédiction publique Inkling : http://home.
 * Lire Zocalo: An Open Source Platform for Deploying Prediction Markets
 * Jeter un oeil à "Combinatorial Information Market Design" et "Logarithmic Market Scoring Rules for
 Modular Combinatorial Information Aggregation" de Robin Hanson
+
+## Vendredi 15.03.2013
+
