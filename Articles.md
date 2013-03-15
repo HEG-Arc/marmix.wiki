@@ -44,6 +44,16 @@ Wolfers a démontré que le succès d'un marché de prédiction dépend de sa ca
 
 Servan-Schreiber a démontré que un marché avec argent virtuel fonctionne autant bien qu'un marché avec argent réel.
 
+Il est conseillé d'utiliser un market-maker automatique dans un marché de prédiction ce qui permet aux traders d'exprimer leurs prédictions à n'importe quel moment et peu importe les positions des autres traders.
+
+Différents types de prédiction : 
+* oui/non : "Nous vendrons 12000 ordinateurs en mars 2013"
+* linéaire : "Combien d'ordinateur vendrons-nous en mars 2013 ?"
+* discrète : "Le projet MarMix sera finit en" a) 2013 b) 2014 c) 2015
+
+Les gens s'intéressent aux prédictions dans leur domaine de travail(field of work) (dans le cas de scientifique).
+
+
 
 
 
