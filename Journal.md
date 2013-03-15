@@ -22,8 +22,10 @@ Essai de la plateforme de marché de prédiction publique Inkling : http://home.
 
 ## Vendredi 15.03.2013
 
-Essai de Zocalo.
-Résumé de "Preparing a Negotiated R&D Portfolio with a Prediction Market". (Disponible dans Articles).
+* Essai de Zocalo.
+* Résumé de "Preparing a Negotiated R&D Portfolio with a Prediction Market". (Disponible dans Articles).
+* Lecture de "Prediction Markets as Web 2.0 Tools for Enterprise 2.0"
+
 
 ### ISSUES
 
