@@ -32,6 +32,10 @@ La recherche pour la production d'un artéfact doit être fait sur d
 1. _Communication sur la recherche (Communication of Research)_
 La recherche doit être présenté du côté technologique mais aussi managérial.
 
+
+***
+
+
 ## Preparing a Negotiated R&D Portfolio with a Prediction Market
 
 Les marchés de prédiction sont des marchés de contrat à terme (future) dont les actifs sont liés à un projet particulier. Ces marchés incorporent une grandes quantités d'information éparpillées sur plusieurs acteurs ayant des intérêts différents. L'information est automatiquement agrégée en un prix d'équilibre, ce prix représentant la valeur du projet.
@@ -52,6 +56,28 @@ Différents types de prédiction :
 * discrète : "Le projet MarMix sera finit en" a) 2013 b) 2014 c) 2015
 
 Les gens s'intéressent aux prédictions dans leur domaine de travail(field of work) (dans le cas de scientifique).
+
+Il faut donner aux traders assez d'information pour optimiser son ROI.
+* graphes
+* historiques
+* traders les plus actifs
+* top10 des gains,mouvements,pertes.
+
+"logarithmic market-maker mechanism" de Hanson : pas adapté à des expériences à grandes échelles. Il 
+réagit de manière excessive si on place plusieurs petits ordres et ce qui permet aux traders de faire des profits disproportionnés. 
+
+5 propositions de conception d'un marché de prédiction (pour la R&D):
+Utiliser un indicateur sous la forme d'un prix rend les évaluations compréhensible par tous les acteurs
+Intégration d'un méchanisme facile pour les IPO (pas de barrière ou de processus de sélection).
+Un marché devrait cacher les méchanismes financiers, les utilisateurs ne sont pas familiés avec ces méchanismes.
+Utiliser une combinaison de sessions en groupes et individuelles.
+Un marché de prédiction pour la R&D devrait utiliser un market-maker automatique (Plus réactif et fluide).
+
+
+***
+
+
+
 
 
 
