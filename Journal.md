@@ -23,10 +23,13 @@ Essai de la plateforme de marché de prédiction publique Inkling : http://home.
 ## Vendredi 15.03.2013
 
 Essai de Zocalo.
+Résumé de "Preparing a Negotiated R&D Portfolio with a Prediction Market". (Disponible dans Articles).
 
 ### ISSUES
 
 Impossible de faire tourner Zocalo.
+
+
 
 ## TODO
 * Se renseigner sur The Wisdom of Crowds de James Surowiecki qui semble être célèbre.
