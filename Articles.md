@@ -76,6 +76,7 @@ Un marché de prédiction pour la R&D devrait utiliser un market-maker automatiq
 
 ***
 
+## Prediction Markets as Web 2.0 Tools for Enterprise 2.0
 
 
 
