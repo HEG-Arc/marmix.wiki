@@ -38,6 +38,16 @@ Les marchés de prédiction sont des marchés de contrat à terme (future) dont 
 
 Différents nom pour "Prediction markets" : "idea futures markets","information markets","virtual stock markets","securities trading of concepts markets".
 
+Les marchés de prédiction apportent souvent de meilleures prédictions que des experts.
+
+Wolfers a démontré que le succès d'un marché de prédiction dépend de sa capacité à attiré des traders non-informés.  Pour résoudre ce problème, un marché peu proposer différente méchanique de trading et de récompense.
+
+Servan-Schreiber a démontré que un marché avec argent virtuel fonctionne autant bien qu'un marché avec argent réel.
+
+
+
+
+
 
 
 
