@@ -78,6 +78,24 @@ Un marché de prédiction pour la R&D devrait utiliser un market-maker automatiq
 
 ## Prediction Markets as Web 2.0 Tools for Enterprise 2.0
 
+Fama a découvert que chaque morceau d'information détenu par les participants est agrégé par le prix d'une prédiction.
+
+Il est important que les participants possèdent des compétences et des profiles différents sinon le marché ne sera pas autant effectif.
+
+La motivation que les traders ont à trader sur un marché est le facteur principal du succès ou de l'échec de ce marché de prédiction.
+
+Techniques pour encourager participation (Siegel) :
+* Utiliser des blogs, newsletters, mailing pour attirer l'attention des traders
+* Utiliser des données créées par les traders pour découvrir d'autres idées
+* Utiliser les meilleurs joueurs comme vecteur de communication
+* S'assurer que les hauts managers sont impliqués et qu'ils communiquent là-dessus
+* Une loterie est plus efficace que de donner des prix aux meilleurs traders.
+* Utiliser la compétition déjà existante entre personne de l'organisation.
+
+Un marché doit être transparent. Tous le monde doit avoir accès au consensus découlant des transactions effectuées par les employés (valeur d'un titre).
+
+
+
 
 
 
