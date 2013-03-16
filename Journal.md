@@ -40,6 +40,7 @@ Impossible de faire tourner Zocalo.
 * Essai de HSX (Hollywood Stock Exchange).
 * Essai de Zocalo sur une autre machine.
 * Résumé de "Prediction Markets as Web 2.0 Tools for Enterprise 2.0".
+* Lecture de  "Zocalo: An Open Source Platform for Deploying Prediction Markets"
 
 ### ISSUES
 
@@ -47,7 +48,6 @@ Zocalo tourne mais impossible de se connecter ou de créer un compte.
 
 ## TODO
 * Regarder le code source de USIFEX
-* Lire Zocalo: An Open Source Platform for Deploying Prediction Markets
 * Jeter un oeil à "Combinatorial Information Market Design" et "Logarithmic Market Scoring Rules for
 Modular Combinatorial Information Aggregation" de Robin Hanson
 * Lire "Berg, J. E., & Rietz, T. A. (2003). Prediction Markets as Decision Support Systems"
