@@ -38,6 +38,7 @@ Impossible de faire tourner Zocalo.
 ## Samedi 16.03.2013
 
 Essai de HSX (Hollywood Stock Exchange).
+
 Résumé de "Prediction Markets as Web 2.0 Tools for Enterprise 2.0".
 
 ### ISSUES
