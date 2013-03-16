@@ -37,12 +37,13 @@ Impossible de faire tourner Zocalo.
 
 ## Samedi 16.03.2013
 
-Essai de HSX (Hollywood Stock Exchange).
-
-Résumé de "Prediction Markets as Web 2.0 Tools for Enterprise 2.0".
+* Essai de HSX (Hollywood Stock Exchange).
+* Essai de Zocalo sur une autre machine.
+* Résumé de "Prediction Markets as Web 2.0 Tools for Enterprise 2.0".
 
 ### ISSUES
 
+Zocalo tourne mais impossible de se connecter ou de créer un compte.
 
 ## TODO
 * Regarder le code source de USIFEX
