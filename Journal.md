@@ -33,6 +33,14 @@ Essai de la plateforme de marché de prédiction publique Inkling : http://home.
 Impossible de faire tourner Zocalo.
 
 
+***
+
+## Samedi 16.03.2013
+
+Essai de HSX (Hollywood Stock Exchange).
+
+### ISSUES
+
 
 ## TODO
 * Regarder le code source de USIFEX
