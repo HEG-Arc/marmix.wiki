@@ -52,3 +52,4 @@ Modular Combinatorial Information Aggregation" de Robin Hanson
 * Lire "Berg, J. E., & Rietz, T. A. (2003). Prediction Markets as Decision Support Systems"
 * Lire "Pennock, D. M. (2004). A dynamic pari-mutuel market for hedging, wagering, and information aggregation."
 * Lire "Gaspoz, C. (2005). Utilisation d  ’ un marché prédictif dans le cadre du projet MICS"
+* S'informer sur le Python et les frameworks disponibles
