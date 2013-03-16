@@ -4,5 +4,7 @@
 
 **IPO** : Une introduction en bourse. Dans le cadre d'un marché de prédiction, on parle aussi d'IPO pour une nouveau titre.
 
+**Noise traders** : Investisseur qui achète ou vend sans utiliser de données fondamentales, ils ont généralement un mauvais timing, ils suivent les tendances et réagissent excessivement aux bonnes et mauvaises nouvelles.
+
 
 
