@@ -54,3 +54,6 @@ Modular Combinatorial Information Aggregation" de Robin Hanson
 * Lire "Pennock, D. M. (2004). A dynamic pari-mutuel market for hedging, wagering, and information aggregation."
 * Lire "Gaspoz, C. (2005). Utilisation d  ’ un marché prédictif dans le cadre du projet MICS"
 * S'informer sur le Python et les frameworks disponibles
+
+## Questions
+* Contenu du rapport à rendre pour le 6 avril ?
