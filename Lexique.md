@@ -2,5 +2,7 @@
 
 **Market-maker** : L'agent de négotiation
 
+**IPO ** : Une introduction en bourse, dans le cadre d'un marché de prédiction, on parle aussi d'IPO pour une nouvelle prédiction.
+
 
 
