@@ -3,7 +3,7 @@ Séance avec Dr.Cédric Gaspoz et Mr.Alessio De Santo, les notes sont disponible
 
 ## Jeudi 14.03.2013
 * Lecture de Design Science in Information System Research, MIS Quarterly. (Disponible sur page Articles du wiki)
-* Recherche d'information sur le fonctionne d'un marché de prédiction.
+* Recherche d'information sur le fonctionnement d'un marché de prédiction.
 * Lecture de "Preparing a Negotiated R&D Portfolio with a Prediction Market".
 * Recherche d'information sur les marchés de prédiction existant.
 
@@ -38,6 +38,7 @@ Impossible de faire tourner Zocalo.
 ## Samedi 16.03.2013
 
 Essai de HSX (Hollywood Stock Exchange).
+Résumé de "Prediction Markets as Web 2.0 Tools for Enterprise 2.0".
 
 ### ISSUES
 
