@@ -16,7 +16,7 @@ Essai de la plateforme de marché de prédiction publique Inkling : http://home.
 * News
 
 
-### ISSUES
+### Problèmes rencontrées
 
 --
 
@@ -28,7 +28,7 @@ Essai de la plateforme de marché de prédiction publique Inkling : http://home.
 * Lecture de "The MarMix Project"
 * Lecture de "Info-day, S. (2006). Application of SWITCHaai in a prediction market."
 
-### ISSUES
+### Problèmes rencontrées
 
 Impossible de faire tourner Zocalo.
 
@@ -42,9 +42,15 @@ Impossible de faire tourner Zocalo.
 * Résumé de "Prediction Markets as Web 2.0 Tools for Enterprise 2.0".
 * Lecture de  "Zocalo: An Open Source Platform for Deploying Prediction Markets"
 
-### ISSUES
+### Problèmes rencontrées
 
 Zocalo tourne mais impossible de se connecter ou de créer un compte.
+
+## Dimanche 17.03.2013
+
+Renseignement sur les architectures pluggables.
+
+### Problèmes rencontrées
 
 ## TODO
 * Regarder le code source de USIFEX
