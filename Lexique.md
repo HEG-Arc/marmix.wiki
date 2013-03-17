@@ -8,5 +8,7 @@
 
 **Double auction markets** : ...
 
+**Linear markets** :
+
 
 
