@@ -48,9 +48,10 @@ Zocalo tourne mais impossible de se connecter ou de créer un compte.
 
 ## Dimanche 17.03.2013
 
-Renseignement sur les architectures pluggables.
-http://solitarygeek.com/java/a-simple-pluggable-java-application
-http://stackoverflow.com/questions/2818415/what-are-the-advantages-and-disadvantages-of-plug-in-based-architecture
+* Renseignement sur les architectures pluggables.
+  - http://solitarygeek.com/java/a-simple-pluggable-java-application
+  - http://stackoverflow.com/questions/2818415/what-are-the-advantages-and-disadvantages-of-plug-in-based-architecture
+* Lecture de "Berg, J. E., & Rietz, T. A. (2003). Prediction Markets as Decision Support Systems"
 
 ### Problèmes rencontrées
 
@@ -58,7 +59,6 @@ http://stackoverflow.com/questions/2818415/what-are-the-advantages-and-disadvant
 * Regarder le code source de USIFEX
 * Jeter un oeil à "Combinatorial Information Market Design" et "Logarithmic Market Scoring Rules for
 Modular Combinatorial Information Aggregation" de Robin Hanson
-* Lire "Berg, J. E., & Rietz, T. A. (2003). Prediction Markets as Decision Support Systems"
 * Lire "Pennock, D. M. (2004). A dynamic pari-mutuel market for hedging, wagering, and information aggregation."
 * Lire "Gaspoz, C. (2005). Utilisation d  ’ un marché prédictif dans le cadre du projet MICS"
 * S'informer sur le Python et les frameworks disponibles
