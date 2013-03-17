@@ -51,7 +51,7 @@ Zocalo tourne mais impossible de se connecter ou de créer un compte.
 * Renseignement sur les architectures pluggables.
   - http://solitarygeek.com/java/a-simple-pluggable-java-application
   - http://stackoverflow.com/questions/2818415/what-are-the-advantages-and-disadvantages-of-plug-in-based-architecture
-* Lecture de "Berg, J. E., & Rietz, T. A. (2003). Prediction Markets as Decision Support Systems"
+* Commencement de "Berg, J. E., & Rietz, T. A. (2003). Prediction Markets as Decision Support Systems"
 
 ### Problèmes rencontrées
 
