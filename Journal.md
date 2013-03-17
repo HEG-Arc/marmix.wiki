@@ -49,6 +49,8 @@ Zocalo tourne mais impossible de se connecter ou de créer un compte.
 ## Dimanche 17.03.2013
 
 Renseignement sur les architectures pluggables.
+http://solitarygeek.com/java/a-simple-pluggable-java-application
+http://stackoverflow.com/questions/2818415/what-are-the-advantages-and-disadvantages-of-plug-in-based-architecture
 
 ### Problèmes rencontrées
 
