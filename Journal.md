@@ -51,9 +51,17 @@ Zocalo tourne mais impossible de se connecter ou de créer un compte.
 * Renseignement sur les architectures pluggables.
   - http://solitarygeek.com/java/a-simple-pluggable-java-application
   - http://stackoverflow.com/questions/2818415/what-are-the-advantages-and-disadvantages-of-plug-in-based-architecture
-* Commencement de "Berg, J. E., & Rietz, T. A. (2003). Prediction Markets as Decision Support Systems"
+* Lecture de "Berg, J. E., & Rietz, T. A. (2003). Prediction Markets as Decision Support Systems"
 
 ### Problèmes rencontrées
+
+## Lundi 18.03.2013
+
+
+
+### Problèmes rencontrées
+
+--
 
 ## TODO
 * Regarder le code source de USIFEX
