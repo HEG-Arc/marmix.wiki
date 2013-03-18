@@ -100,6 +100,29 @@ L'article explique comment le parti républicain aurait pu faire compétition à
 
 Beaucoup de formules dans l'article qui pourront être intéressantes dans la suite du projet.
 
+## A dynamic pari-mutuel market for hedging, wagering, and information aggregation
+
+Un "Dynamic pari-mutuel" (DPM) peut être vu comme un hybride en un "para-mutuel market" et un "continuous double-auction market" (CDA).
+
+Il y a toujours un market maker prêt à acheter des ordres mais il n'y a pas de market-maker prêt à vendre des ordres, la vente est réalisée via un méchanisme de CDA.
+
+Dans un CDA : Un moyen de provoquer de la liquidité est de pourvoir un market-maker qui est prêt à acheter et à vendre un grand nombre d'ordre. On appelle ce méchanisme un "continuous double-auction market with market maker" (CDAwMM).
+
+Un market maker est un trader comme les autres sauf qu'il est prêt à acheter/vendre beaucoup un gros volumes d'échange. Il peut être automatique ou une personne. L'ajout d'un market maker augmente la liquidité.  Ceci expose le market maker à des risques.
+
+Dans un DPM, chaque dollar achète une part dans le gain/la récompense dépendant de l'état des paris au moment de l'achat. Un pari sur A quand tout le monde parie sur B offre un meilleur profit que un pari sur A quand tout le monde parie sur A. A chaque instant, un certain montant achète un certain nombre de part.
+
+Soit trois propriétés d'un marché : 
+1. La garantie de la liquidité
+2. Pas de risque pour l'institution du marché
+3. Incorporation continue de l'information
+
+Un DPM respecte les trois propriétés.
+Un CDA respecte 2 et 3.
+Un CDAwMM respecte 1 et 3.
+
+Dans un DPM, un trader peut retirer son argent directement pour mettre fin un gain ou une perte.
+
 
 
 
