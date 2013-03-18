@@ -6,9 +6,10 @@
 
 **Noise traders** : Investisseur qui achète ou vend sans utiliser de données fondamentales, ils ont généralement un mauvais timing, ils suivent les tendances et réagissent excessivement aux bonnes et mauvaises nouvelles.
 
-**Double auction markets** : ...
+**Double auction markets** : Un marché avec plusieurs acheteurs et plusieurs vendeurs qui se achètent/vendent des titres à un courtier.
 
-**Linear markets** :
+**Linear markets** : Marché traditionnel caractérisé par le mouvement d'un bien sur toute la chaîne d'approvisionnement.
+
 
 
 
