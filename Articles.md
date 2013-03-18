@@ -94,6 +94,11 @@ Techniques pour encourager participation (Siegel) :
 
 Un marché doit être transparent. Tous le monde doit avoir accès au consensus découlant des transactions effectuées par les employés (valeur d'un titre).
 
+## Prediction Markets as Decision Support Systems
+
+L'article explique comment le parti républicain aurait pu faire compétition à Bill Clinton à l'aide des marchés de prédiction. Le IEM (Iowa Electronic Markets) a évalué que Powell aurait été un bien meilleur adversaire à Clinton que Dole, en expliquant mathématiquement que les votes que Powell recevait faisait baisser ceux de Clinton.
+
+Beaucoup de formules dans l'article qui pourront être intéressantes dans la suite du projet.
 
 
 
