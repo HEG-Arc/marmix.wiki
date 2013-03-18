@@ -12,6 +12,10 @@
 
 **Parimutuel markets** : Marché où tous les paris vont dans une cagnotte (sans compter la taxe du bookmaker). Les gagnants se partagent les gains selon la cote qu'ils avaient (odd), c'est le système utilisé dans les course de chevaux.
 
+**Market liquidity/Liquidité d'un marché** : Un marché où l'on peut rapidement acheter ou vendre des titres. Quand peu de trader participe dans un marché (on parle généralement d'un marché "Continuous double-action"), il peut devenir illiquide.
+
+
+
 
 
 
