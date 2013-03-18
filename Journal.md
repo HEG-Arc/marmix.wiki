@@ -57,6 +57,7 @@ Zocalo tourne mais impossible de se connecter ou de créer un compte.
 
 ## Lundi 18.03.2013
 
+* Lecture de "A dynamic pari-mutuel market for hedging, wagering, and information aggregation"
 
 
 ### Problèmes rencontrées
