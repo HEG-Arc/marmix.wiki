@@ -10,6 +10,8 @@
 
 **Linear markets** : Marché traditionnel caractérisé par le mouvement d'un bien sur toute la chaîne d'approvisionnement.
 
+**Parimutuel markets** : Marché où tous les paris vont dans une cagnotte (sans compter la taxe du bookmaker). Les gagnants se partagent les gains selon la cote qu'ils avaient (odd), c'est le système utilisé dans les course de chevaux.
+
 
 
 
