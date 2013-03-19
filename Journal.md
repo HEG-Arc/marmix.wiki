@@ -69,7 +69,7 @@ Zocalo tourne mais impossible de se connecter ou de créer un compte.
 ## Mardi 19.03.2013
 
 * Lecture de "Luckner, S. (2008). Prediction Markets : Fundamentals , Key Design Elements , and Applications"
-
+* Lecture de "The Promise of Prediction Markets"
 ### Problèmes rencontrées
 
 --
