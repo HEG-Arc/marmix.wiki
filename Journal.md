@@ -70,18 +70,16 @@ Zocalo tourne mais impossible de se connecter ou de créer un compte.
 
 * Lecture de "Luckner, S. (2008). Prediction Markets : Fundamentals , Key Design Elements , and Applications"
 * Lecture de "The Promise of Prediction Markets"
+
 ### Problèmes rencontrées
 
 --
 
 
 ## TODO
-* Regarder le code source de USIFEX
-* Jeter un oeil à "Combinatorial Information Market Design" et "Logarithmic Market Scoring Rules for
-Modular Combinatorial Information Aggregation" de Robin Hanson
-* Lire "Pennock, D. M. (2004). A dynamic pari-mutuel market for hedging, wagering, and information aggregation."
 * Lire "Gaspoz, C. (2005). Utilisation d  ’ un marché prédictif dans le cadre du projet MICS"
+* Lire Luckner, S., Schröder, J., Slamka, C., Franke, M., Geyer-Schulz, A., Skiera, B., Spann, M., et al. (2012). Prediction Markets"
+* Commencer la rédaction du rapport
+* Finir "The Wisdom of Crowds"
 * S'informer sur le Python et les frameworks disponibles
-
-## Questions
-* Contenu du rapport à rendre pour le 6 avril ?
+* Regarder le code source de USIFEX
