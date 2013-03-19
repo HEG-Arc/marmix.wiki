@@ -140,6 +140,10 @@ Il faut penser, si on a un contrat prédictif sur un bien, que va-t-il se passer
 
 Yahoo’s Tech Buzz game implémente le DPM de Pennock.
 
+## The Promise of Prediction Markets
+
+
+Très peu intéressant. Explique ce que c'est un marché de prédiction en bref et ils parlent principalement des lois aux USA concernant les jeux d'argent.
 
 
 
