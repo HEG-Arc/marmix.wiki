@@ -59,11 +59,21 @@ Zocalo tourne mais impossible de se connecter ou de créer un compte.
 
 * Lecture et résumé de "A dynamic pari-mutuel market for hedging, wagering, and information aggregation"
 * Commencement de "The Wisdom of Crowds" de James Surowiecki.
+* Séance à 15h00.
 
 
 ### Problèmes rencontrées
 
 --
+
+## Mardi 19.03.2013
+
+* Lecture de "Luckner, S. (2008). Prediction Markets : Fundamentals , Key Design Elements , and Applications"
+
+### Problèmes rencontrées
+
+--
+
 
 ## TODO
 * Regarder le code source de USIFEX
