@@ -123,6 +123,22 @@ Un CDAwMM respecte 1 et 3.
 
 Dans un DPM, un trader peut retirer son argent directement pour mettre fin un gain ou une perte.
 
+## Prediction Markets : Fundamentals , Key Design Elements , and Applications
+
+L'article regroupe les notions des autres articles.
+
+Les éléments clés de design :
+* La spécification des contrats
+* Le méchanisme de trading
+* Les incitations pour s'assurer que les traders révéle de l'information
+* La diversité d'information
+* Le désaccord entre les traders est désirable, la sélection de ceux-ci est un élément clé
+
+On y apprend les différents marchés de prédiction existant avec une comparaison de ceux-ci.
+
+Il faut penser, si on a un contrat prédictif sur un bien, que va-t-il se passer si l'entreprise arrête de le produire ?
+
+Yahoo’s Tech Buzz game implémente le DPM de Pennock.
 
 
 
