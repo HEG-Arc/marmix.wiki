@@ -71,6 +71,15 @@ Zocalo tourne mais impossible de se connecter ou de créer un compte.
 * Lecture de "Luckner, S. (2008). Prediction Markets : Fundamentals , Key Design Elements , and Applications"
 * Lecture de "The Promise of Prediction Markets"
 
+## Jeudi 21.03.2013
+
+* Lecture de "The Wisdom of Crowds" de James Surowiecki.
+
+## Vendredi 22.03.2013
+
+* 
+
+
 ### Problèmes rencontrées
 
 --
