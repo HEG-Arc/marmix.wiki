@@ -77,7 +77,8 @@ Zocalo tourne mais impossible de se connecter ou de créer un compte.
 
 ## Vendredi 22.03.2013
 
-* 
+* Lecture de "Five Open Questions about Prediction Markets"
+
 
 
 ### Problèmes rencontrées
