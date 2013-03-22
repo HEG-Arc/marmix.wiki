@@ -89,8 +89,8 @@ Zocalo tourne mais impossible de se connecter ou de créer un compte.
 
 ## TODO
 * Lire "Gaspoz, C. (2005). Utilisation d  ’ un marché prédictif dans le cadre du projet MICS"
-* Lire Luckner, S., Schröder, J., Slamka, C., Franke, M., Geyer-Schulz, A., Skiera, B., Spann, M., et al. (2012). Prediction Markets"
 * Commencer la rédaction du rapport
 * Finir "The Wisdom of Crowds"
 * S'informer sur le Python et les frameworks disponibles
 * Regarder le code source de USIFEX
+* p57 de "Prediction Markets", articles intéressant.
