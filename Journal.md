@@ -78,7 +78,8 @@ Zocalo tourne mais impossible de se connecter ou de créer un compte.
 ## Vendredi 22.03.2013
 
 * Lecture de "Five Open Questions about Prediction Markets"
-* Lecture de "Prediction Markets".
+* Lecture de Luckner, S., Schröder, J., Slamka, C., Franke, M., Geyer-Schulz, A., Skiera, B., Spann, M., et al. (2012). Prediction Markets (p. 140).
+* Commencement du rapport
 
 
 
