@@ -145,9 +145,19 @@ Yahoo’s Tech Buzz game implémente le DPM de Pennock.
 
 Très peu intéressant. Explique ce que c'est un marché de prédiction en bref et ils parlent principalement des lois aux USA concernant les jeux d'argent.
 
+## Five Open Questions about Prediction Markets
 
-
-
+* Comment pouvons-nous attirer les traders non-informés ?
+Le succès d'un marché de prédiction dépend de façon critique à la capacité à attirer des traders non-informés.
+* Comment pouvons-nous équilibrer les intérêts ?
+En 2004 Yasser Arafat est tombé malade alors qu'il existant un contrat sur son départ de l'état Palestinien. Le problème est que souvent un contrat est présenté par une simple phrase et donc ne stipulait pas ce qu'il se passait dans des cas comme ceci.
+* Comment pouvons-nous gérer les manipulations ?
+Des supporters de Pat Buchanan ont essayé de faire monter le prix sur l'IEM. Le prix est revenu à la normal après 24 heures.
+Il est donc important que le marché revienne au prix correspondant à l'information agrégée.
+* Comment pouvons-nous nous assurer de la calibration/l'étalonnage sur les petites probabilités  ?
+Les gens ne sont pas "calibrés" pour les petites probabilités comme certains psychologues l'ont démontrés.
+* Comment pouvons-nous séparer la cause de la corrélation ?
+Dans le cadre politique, quand nous avons plusieurs contrats, il est difficile de comprendre si un le mouvement d'un contrat est la cause du mouvement d'un autre ou si les deux contrats sont simplement corrélés.
 
 
 
