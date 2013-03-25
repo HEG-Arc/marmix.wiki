@@ -86,8 +86,8 @@ Zocalo tourne mais impossible de se connecter ou de créer un compte.
 ### Problèmes rencontrées
 
 --
-
-
+## Lundi 25. 03. 2013
+* Lecture et terminaison de "The Wisdom of Crowds"
 ## TODO
 * Lire "Gaspoz, C. (2005). Utilisation d  ’ un marché prédictif dans le cadre du projet MICS"
 * Commencer la rédaction du rapport
