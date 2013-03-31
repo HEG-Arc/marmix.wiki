@@ -64,3 +64,25 @@ Modèle de recherche
 
 ***
 
+## Séance 2 - 18-03-2013
+
+
+
+
+
+***
+
+## Séance 3 - 28-03-2013
+
+Discussion axée sur la journée du Mercredi 03.04 ou je participerai à une expérience à l'UNIL.
+
+Dans ce jeu j'observerai 14 étudiants faisant partie d'un groupe d'investisseur, ils vont investir sur un marché prédiction assez d'essayer de prédire le bénéfice net de 8 équipes. Les investisseurs vont recevoir une note par rapport à leur portefeuille.
+
+Cette expérience me permettra d'utiliser ces données pour mes recherches en observant les tendances et de récupérer un maximum d'info des traders du marché de prédiction.
+
+Dr.Gaspoz me conseille de lire le chapitre Design de sa thèse de Doctorat. (Chapitre 4.7).
+
+Il faut que je vienne avec des propositions pour les participants.
+Quelques idées survenues pendant la séance :
+* Des ordres stops
+* Discuter ce qu'ils utilisent dans le dashboard.
