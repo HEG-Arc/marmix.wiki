@@ -66,6 +66,25 @@ Modèle de recherche
 
 ## Séance 2 - 18-03-2013
 
+Séance axée sur le contenu du rapport.
+
+* Processus -> modèle de recherche
+* Idée de comment m'y prendre
+* Restreindre le sujet par rapport à mon intérêt
+* Parler de l'approche que je vais adopter
+* Pour un problème à solutionner, parler de la façon dont je vais m'y prendre sans apporter de solution
+* Générique en méthodologie
+* Parler des données, l'architecture et du design
+* Établir un framework ?
+* Parler des problèmes de liquidité
+* Parler des idées (plateforme flexible etc.)
+* Justifier mais pas réinventer la partie économique
+* Je dois effectuer le projet par rapport à ce que je sais faire
+* Quel angle je veux prendre (par rapport à mes intérêts, où je suis bon)
+* Créativité
+* Pour le design -> proposer des guidelines pour un contexte
+* Effectuer une contribution
+* Parler de la manière, effectuer une réflexion
 
 
 
