@@ -96,7 +96,8 @@ Zocalo tourne mais impossible de se connecter ou de créer un compte.
 
 ## Dimanche 31.03.2013
 
-Lecture du chapitre 4.7 "Design" de "Gaspoz, C. (2010). Prediction markets supporting technology assessment."
+* Lecture du chapitre 4.7 "Design" de "Gaspoz, C. (2010). Prediction markets supporting technology assessment."
+* Rédaction du rapport
 
 ## TODO
 * Lire "Gaspoz, C. (2005). Utilisation d  ’ un marché prédictif dans le cadre du projet MICS"
