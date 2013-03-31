@@ -101,3 +101,4 @@ Zocalo tourne mais impossible de se connecter ou de créer un compte.
 * S'informer sur le Python et les frameworks disponibles
 * Regarder le code source de USIFEX
 * p57 de "Prediction Markets", articles intéressant.
+* Regarder ce qui se fait sur Swissquote (au niveau des outils)
