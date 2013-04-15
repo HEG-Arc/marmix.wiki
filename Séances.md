@@ -105,3 +105,7 @@ Il faut que je vienne avec des propositions pour les participants.
 Quelques idées survenues pendant la séance :
 * Des ordres stops
 * Discuter ce qu'ils utilisent dans le dashboard.
+
+## Séance 4 - 15.04.2013
+
+...
