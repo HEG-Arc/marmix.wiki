@@ -11,3 +11,4 @@ Réalisation de la demande de ratification
 
 ## Vendredi
 Réalisation de la demande de ratification
+Envoie de la première version de la demande de ratification
