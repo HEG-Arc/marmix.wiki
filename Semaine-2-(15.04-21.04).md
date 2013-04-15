@@ -1,5 +1,6 @@
 ## Lundi
-Réalisation d'une nouvelle planification
+13:30 - 14:30 : Réunion avec le directeur de travail
+14:30 - 4:30 : Etablissement de la liste des fonctionnalités par rôle.
 
 ## Mardi
 
