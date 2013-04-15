@@ -1,0 +1,2 @@
+* Utiliser PostgreSQL
+* Utiliser Django
