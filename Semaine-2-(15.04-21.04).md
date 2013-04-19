@@ -1,11 +1,18 @@
 ## Lundi
-* 8:30 - 12:30 : Finalisation de la demande de ratification et impression
-* 13:30 - 14:30 : Réunion avec le directeur de travail
-* 14:30 - 4:30 : Etablissement de la liste des fonctionnalités par rôle.
+* Finalisation de la demande de ratification et impression
+* Réunion avec le directeur de travail
+* Etablissement de la liste des fonctionnalités par rôle.
 
 ## Mardi
+* Préparation d'une nouvelle planification
+* Finition de la liste des fonctionnalités par rôle
 
 ## Jeudi
-
+* Préparation de la présentation
 
 ## Vendredi
+* Préparation de la présentation
+
+## Samedi
+
+## Dimanche
