@@ -10,8 +10,10 @@
 (http://www.siteduzero.com/informatique/tutoriels/apprenez-a-programmer-en-python)
 
 ## Vendredi
-* 
+* Finition des cas d'utilisation
+* Commencement des diagrammes de séquences
 
 ## Samedi
 
+* Programmation en Python, essai, apprentissage
 ## Dimanche
