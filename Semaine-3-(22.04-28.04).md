@@ -16,4 +16,8 @@
 ## Samedi
 
 * Programmation en Python, essai, apprentissage
+
 ## Dimanche
+
+* Commencement de la partie 3 du tutoriel sur le site du zéro
+(http://www.siteduzero.com/informatique/tutoriels/apprenez-a-programmer-en-python)
