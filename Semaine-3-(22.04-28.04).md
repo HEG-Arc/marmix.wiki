@@ -11,7 +11,6 @@
 
 ## Vendredi
 * Finition des cas d'utilisation
-* Commencement des diagrammes de séquences
 
 ## Samedi
 
