@@ -120,10 +120,22 @@ Quelques idées survenues pendant la séance :
 * Récompenser les gens qui font des bonnes prédictions -> dividendes
 * Joueurs fictifs -> moyen à avoir -> agent intelligent 
 
-
-
-
-
 ## Séance 5 - 02.05.2013
 
-...
+* Librairie Python pour les charts -> PChartDirector, il y avait aussi GD2 mais moyen
+* Possibilité d'intégrer les données dans Excel -> bonne idée -> Inkling le permet
+* Regarder MarketMaker de Zocalo (et MarMix) :  existe en Lisp aussi
+* Modèle de données -> IDEOSPHERE, Inkling 
+* Garantie (vente à découvert)
+* IPO -> comment définit-on le prix d'ouverture
+  - 5 jours, prix ouvert, faire matcher
+  - Enchère
+  - Que ce soit configurable
+* Avoir un coût de transaction configurable
+* Dividendes configurable
+
+ Notes situés sur l'image du retour d'expérience HEC
+* Avoir une simulation des conséquences de nos actions
+* Avoir un portefeuille détaillé
+* API de données -> REST + JSON
+* Dashboard administrateur : qui fournit de l'info, qui en fait perdre ?
