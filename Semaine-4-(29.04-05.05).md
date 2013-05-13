@@ -5,12 +5,14 @@
 * Commencement du livre "Tarek Ziadé,Programmation Python Conception et optimisation"
 
 ## Mardi
-
+* Travail sur le modèle de données
+* Programmation Python essai, test
 
 ## Jeudi
+* Séance avec le directeur de thèse (voir note de Séance)
 
 ## Vendredi
-
+* Avancement dans le tutorial Python du siteduzero
 
 ## Samedi
 
