@@ -108,4 +108,22 @@ Quelques idées survenues pendant la séance :
 
 ## Séance 4 - 15.04.2013
 
+* Découper la programmation en plusieurs parties
+* Faire une planif à la fin de la modélisation + analyse technique
+* Distinction actions long terme / court terme, choisir quelles actions vendre pour une même prédiction -> pas de regroupement
+* Afficher les différents prix d'action de notre portefeuille (30 à 40) (20 à 39) (40 à 38)
+* Rajouter plein d'aides en ligne -> infobulles, documentation, tutoriaux -> l'utilisateur doit comprendre tout ce qu'il se passe et tout ce qu'il fait.
+* Algo puisse faire un ** calcul pour prévision ** en cas d'action et de pouvoir revenir en arrière
+* Coût de transaction à choix
+* Servir des intérêts sur le cash placé pour favoriser le placement à long terme ( intérets négatifs en cas de non placement et intérêts positifs en cas de placement)
+* Verser des dividendes en fonction du portefeuille qu'on a.
+* Récompenser les gens qui font des bonnes prédictions -> dividendes
+* Joueurs fictifs -> moyen à avoir -> agent intelligent 
+
+
+
+
+
+## Séance 5 - 02.05.2013
+
 ...
