@@ -5,7 +5,8 @@
 
 
 ## Mardi
-
+* Tutoriel sur Django http://www.siteduzero.com/informatique/tutoriels/developpez-votre-site-web-avec-le-framework-django
+* Essai de création du projet avec Django
 
 ## Jeudi
 
