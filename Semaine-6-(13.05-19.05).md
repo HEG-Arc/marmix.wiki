@@ -10,6 +10,7 @@
 * Installation de PyCharm et création d'un projet avec Django
 
 ## Jeudi
+* Séance sur la défense du TB  par Mr.Sunier
 
 ## Vendredi
 
