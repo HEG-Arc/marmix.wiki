@@ -15,7 +15,7 @@
 
 
 ## Samedi
-
+* Création de la structure et de la logique REST du WebService
 
 
 ## Dimanche
