@@ -10,7 +10,5 @@
 ## Vendredi
 * Programmation (partie utilisateur - connexion - session)
 
-## Samedi
-
-
-## Dimanche
+## Samedi - Dimanche
+* Rédaction rapport pratique
