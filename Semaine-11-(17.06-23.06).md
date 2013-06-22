@@ -10,6 +10,7 @@
 ## Jeudi
 * Ajout d'un sélecteur de date, problème de conversion et de format de date
 ## Vendredi
-
+* Rédaction du rapport 
 
 ## Samedi - Dimanche
+* Rédaction du rapport
