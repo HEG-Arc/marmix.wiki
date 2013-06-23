@@ -14,3 +14,4 @@
 
 ## Samedi - Dimanche
 * Rédaction du rapport
+* Préparation du rapport pour correction intermédiaire
