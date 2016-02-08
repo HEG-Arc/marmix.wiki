@@ -1,3 +1,4 @@
+```xml
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:ws="http://ws.erpsim.hec.ca/">
    <soapenv:Header/>
    <soapenv:Body>
@@ -24,3 +25,4 @@
       </ws:getSimState>
    </soapenv:Body>
 </soapenv:Envelope>
+```
